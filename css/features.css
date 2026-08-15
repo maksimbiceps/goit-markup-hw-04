@@ -1,0 +1,16 @@
+.features {
+}
+.features-title {
+}
+.features-list {
+  display: flex;
+  gap: 24px;
+}
+.features-item {
+  width: 264px;
+}
+.features-name {
+  margin-bottom: 8px;
+}
+.features-description {
+}
