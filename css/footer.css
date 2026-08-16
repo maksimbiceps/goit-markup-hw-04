@@ -18,3 +18,42 @@
 .footer {
   padding: 100px 0px;
 }
+
+.footer-left {
+  margin-right: 120px;
+}
+.footer .container .social-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 0px;
+}
+
+.social-wrapper h3 {
+  font-weight: 500;
+  font-size: 16px;
+
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+.social-list {
+  display: flex;
+  gap: 16px;
+}
+.social-item {
+}
+
+.social-item:hover .social-link {
+  background-color: #31d0aa;
+}
+.social-item:focus .social-link {
+  background-color: #31d0aa;
+}
+.social-link {
+}
+
+.footer .container {
+  display: flex;
+  align-items: center;
+}
