@@ -29,7 +29,7 @@
   padding-left: 0px;
 }
 
-.social-wrapper h3 {
+.social-wrapper p {
   font-weight: 500;
   font-size: 16px;
 
@@ -52,8 +52,15 @@
 }
 .social-link {
 }
+.footer .social-link:focus {
+  background-color: #31d0aa;
+}
 
 .footer .container {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+}
+
+.social-wrapper.bottom {
+  gap: 16px;
 }

@@ -31,19 +31,17 @@
   text-align: center;
 }
 .team-text {
-  padding-top: 32px;
-  padding-left: 16px;
-  padding-right: 16px;
 }
+.team-wrapper {
+  padding: 32px 16px;
+}
+
 .social-wrapper {
   display: flex;
   gap: 24px;
   align-items: center;
   justify-content: center;
   margin-top: 8px;
-  padding-bottom: 32px;
-  padding-left: 16px;
-  padding-right: 16px;
 }
 .social-link {
   width: 40px;
